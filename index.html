@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Principal - Tarefa Web</title>
+    
+    <!-- Importando a fonte Poppins para um visual mais moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --cor-fundo: #f4f7f6;
+            --cor-texto: #333;
+            --cor-titulo: #005a9c;
+            --cor-card: #ffffff;
+            --cor-sombra: rgba(0, 0, 0, 0.1);
+            --cor-borda: #e0e0e0;
+            --cor-hover: #007bff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--cor-titulo);
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card-link {
+            display: block;
+            background-color: var(--cor-card);
+            border-radius: 10px;
+            padding: 2rem;
+            text-decoration: none;
+            color: var(--cor-texto);
+            border: 1px solid var(--cor-borda);
+            box-shadow: 0 4px 15px var(--cor-sombra);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            border-color: var(--cor-hover);
+        }
+
+        .card-link h2 {
+            font-size: 1.5rem;
+            color: var(--cor-titulo);
+            margin-bottom: 0.5rem;
+        }
+        
+        .card-link h2 span {
+            font-size: 1rem;
+            color: #999;
+            font-weight: 400;
+        }
+
+        .card-link p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid var(--cor-borda);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Menu de Navegação</h1>
+            <p>Trabalho de Desenvolvimento Web - Demonstrações de JavaScript</p>
+        </header>
+
+        <main>
+            <div class="menu-grid">
+                <!-- Link para a Página 1 -->
+                <a href="./pag1/pagina1.html" class="card-link">
+                    <h2>Página 1 <span>/pag1/</span></h2>
+                    <p>Demonstração de Variáveis, Tipos de Dados e Interação com o usuário (`alert`, `prompt`).</p>
+                </a>
+
+                <!-- Link para a Página 2 -->
+                <a href="./pag2/pagina2.html" class="card-link">
+                    <h2>Página 2 <span>/pag2/</span></h2>
+                    <p>Foco em Operadores Matemáticos, Lógicos e o uso da biblioteca `Math` para cálculos.</p>
+                </a>
+
+                <!-- Link para a Página 3 -->
+                <a href="./pag3/pagina3.html" class="card-link">
+                    <h2>Página 3 <span>/pag3/</span></h2>
+                    <p>Exemplos de Estruturas de Seleção, como `if/else`, `switch case` e o operador ternário.</p>
+                </a>
+
+                <!-- Link para a Página 4 -->
+                <a href="./pag4/pagina4.html" class="card-link">
+                    <h2>Página 4 <span>/pag4/</span></h2>
+                    <p>Uso de Estruturas de Repetição (`for...of`, `for...in`, `while`) para gerar conteúdo dinâmico.</p>
+                </a>
+
+                <!-- Link para a Página 5 -->
+                <a href="./pag5/pagina5.html" class="card-link">
+                    <h2>Página 5 <span>/pag5/</span></h2>
+                    <p>Combinação de Arrays e Funções para criar uma lista de compras interativa.</p>
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <p>Desenvolvido como parte da tarefa de Revisão de JavaScript.</p>
+        </footer>
+    </div>
+
+</body>
+</html>

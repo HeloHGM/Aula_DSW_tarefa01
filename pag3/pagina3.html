@@ -1,0 +1,30 @@
+<!-- Arquivo: pagina3.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Página 3: Condicionais</title>
+    <style>
+        body { font-family: sans-serif; background-color: #fff3e0; padding: 20px; }
+        h1 { color: #ef6c00; }
+        input { padding: 8px; margin-right: 10px; }
+        button { padding: 8px 15px; cursor: pointer; }
+        #resultado { margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Demonstração de Estruturas de Seleção</h1>
+    
+    <h3>Teste de Idade (if/else)</h3>
+    <input type="number" id="idadeInput" placeholder="Digite sua idade">
+    <button onclick="verificarIdade()">Verificar</button>
+
+    <h3>Escolha uma cor (switch case)</h3>
+    <input type="text" id="corInput" placeholder="Digite 'vermelho' ou 'azul'">
+    <button onclick="verificarCor()">Verificar</button>
+    
+    <p id="resultado"></p>
+
+    <script src="script3.js"></script>
+</body>
+</html>
